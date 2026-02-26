@@ -1,0 +1,22 @@
+### Backdoors things
+
+- Create the functions that will be used on the system
+    - [ ]  Functions that will call the menus // STEP 1
+    - [ ]  Functions that will manage the itens
+    - [ ]  Function for print something for the user
+    - [ ]  Function for request something for the user keyboard
+    - [ ]  Function that will manage the User/login
+    - [ ]  Functions for Create, read and delete .txt for the system.
+    - [ ]  Functions for Mathematics
+    - [ ]  Function that will be used in case that happened something wrong
+
+- Create the structure for define and manage the itens
+    - [ ]  Create users and save their info's
+    - [ ]  Manage passwords whit a little of cryptography
+    - [ ]  Read the users info's
+- 
+
+### GUI Things
+
+- Menus
+    - [ ]  Initial Menu (User, Password)
